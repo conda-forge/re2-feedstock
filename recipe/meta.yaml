@@ -1,4 +1,4 @@
-{% set version = "2025-11-05" %}
+{% set version = "2026-12-08" %}
 {% set dotversion = version.replace('-', '.') %}
 
 # see https://github.com/google/re2/blob/2023-06-01/CMakeLists.txt#L32-L34
@@ -11,10 +11,10 @@ package:
 
 source:
   url: http://github.com/google/re2/archive/{{ version }}.tar.gz
-  sha256: 87f6029d2f6de8aa023654240a03ada90e876ce9a4676e258dd01ea4c26ffd67
+  sha256: d1f900f69d85bf46f5c3245b447d19f1830cc0d965bc8a5554545489d5244e0e
 
 build:
-  number: 4
+  number: 0
   detect_binary_files_with_prefix: true
 
 requirements:
